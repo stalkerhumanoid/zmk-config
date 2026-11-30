@@ -25,7 +25,7 @@ Although the shield is `corne` (42 positions), the physical board is a 36-key Ch
 Layers are named via `#define` at the top of the keymap and referenced by those names (`GALLIUM`, `NUM`, `SYM`, `NAV`, `MISC`, `FUN`, `GAME`, `DEAD`). Layer order in the `keymap` node must match the `#define` numbering.
 
 Custom behaviors defined in the keymap:
-- `hml` / `hmr` — home row mods (hold-tap, balanced flavor) with `hold-trigger-key-positions` restricted to the opposite hand.
+- `hml` / `hmr` — home row mods (hold-tap, balanced flavor) with `hold-trigger-key-positions` set to the opposite hand plus all six thumb keys (so same-hand thumb shortcuts like Alt+Tab work).
 - `td_shift` — tap dance: one-shot shift on tap, `&caps_word` on double tap.
 - `mylt` — custom layer-tap hold-tap; the base layer's thumb keys all use it (e.g. `&mylt NAV SPACE`).
 
